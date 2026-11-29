@@ -1,5 +1,5 @@
 # 内容：Meta
-# 数量：42条
+# 数量：44条
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
 DOMAIN-SUFFIX,facebook.com
@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-KEYWORD,whatsapp
 DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.ai
 IP-CIDR,31.13.24.0/21,no-resolve
 IP-CIDR,31.13.64.0/18,no-resolve
 IP-CIDR,45.64.40.0/22,no-resolve
