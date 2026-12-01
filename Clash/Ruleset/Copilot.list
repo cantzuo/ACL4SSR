@@ -1,29 +1,33 @@
 
-# Copilot 核心服务
+# NAME: Microsoft Copilot
+# AUTHOR: Custom
+# UPDATED: 2026-12-01
+# DESCRIPTION: Microsoft 365 Copilot for iOS Word
+
+# ===== Copilot 核心服务 =====
 DOMAIN-SUFFIX,cloud.microsoft
 
-# Microsoft 登录 / 身份认证
+# ===== Microsoft 登录与身份认证 =====
 DOMAIN,login.microsoftonline.com
 DOMAIN,login.microsoft.com
 DOMAIN,login.windows.net
 DOMAIN,login.live.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msftauth.net
 
-# Microsoft Graph / Copilot 后端
+# ===== Microsoft Graph 与 Copilot 后端 =====
 DOMAIN,graph.microsoft.com
 DOMAIN,substrate.office.com
 
-# Office / Copilot
-DOMAIN,odc.officeapps.live.com
-DOMAIN,cdn.odc.officeapps.live.com
-DOMAIN-SUFFIX,officeapps.live.com
+# ===== Microsoft 365 / Office 服务 =====
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,sharepoint.com
 
-# Office 静态资源
+# ===== Office 云端服务 =====
+DOMAIN,odc.officeapps.live.com
 DOMAIN-SUFFIX,res.cdn.office.net
 
-# Copilot 相关
+# ===== Copilot 相关服务 =====
 DOMAIN-KEYWORD,titles.prod.mos.microsoft.com
-
-# Cowork / Agent / Autopilot
-DOMAIN-SUFFIX,gateway.prod.island.powerapps.com
