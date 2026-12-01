@@ -1,0 +1,29 @@
+
+# Copilot 核心服务
+DOMAIN-SUFFIX,cloud.microsoft
+
+# Microsoft 登录 / 身份认证
+DOMAIN,login.microsoftonline.com
+DOMAIN,login.microsoft.com
+DOMAIN,login.windows.net
+DOMAIN,login.live.com
+
+# Microsoft Graph / Copilot 后端
+DOMAIN,graph.microsoft.com
+DOMAIN,substrate.office.com
+
+# Office / Copilot
+DOMAIN,odc.officeapps.live.com
+DOMAIN,cdn.odc.officeapps.live.com
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office.net
+
+# Office 静态资源
+DOMAIN-SUFFIX,res.cdn.office.net
+
+# Copilot 相关
+DOMAIN-KEYWORD,titles.prod.mos.microsoft.com
+
+# Cowork / Agent / Autopilot
+DOMAIN-SUFFIX,gateway.prod.island.powerapps.com
