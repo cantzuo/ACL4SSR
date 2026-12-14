@@ -3,7 +3,9 @@
 # FORMAT: Shadowrocket
 # NOTE: Exact duplicate rule lines are removed; comments and source headers are retained below.
 #Muse
+# Meta AI - Muse Hatch
 DOMAIN,hatch.metaaivm.com
+DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
 # Facebook - user-provided rules
 DOMAIN-KEYWORD,facebook
